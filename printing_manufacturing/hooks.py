@@ -1,9 +1,9 @@
 app_name = "printing_manufacturing"
-app_title = "Printing Manufacturing manufacturing"
-app_publisher = "Zak@gmail.com"
-app_description = "Test"
+app_title = "Printing Manufacturing"
+app_publisher = "GUBA IT Solution"
+app_description = "Printing Manufacturing ERP customization for ERPNext"
 app_email = "Zak@gmail.com"
-app_license = "mit"
+app_license = "MIT"
 
 # Apps
 # ------------------
